@@ -68,6 +68,7 @@
     <string name="home_update_success">Atualização de fontes concluída</string>
     <string name="home_update_success_subtitle">Suas fontes estão atualizadas</string>
     <string name="home_sources_are_loading">Carregando fontes, por favor aguarde…</string>
+    <string name="home_sources_no_patches">Nenhuma das fontes ativadas contém modificações</string>
     <string name="home_search_apps">Pesquisar aplicativos</string>
     <string name="list_options_title">Ordenar e filtrar</string>
     <string name="list_options_state_description">Ordenado por %1$s, filtrado por %2$s</string>
@@ -1379,6 +1380,8 @@ Detalhes: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Pula as instruções de download e abre o assistente confiável</string>
     <string name="settings_system_apk_download_helper_auto_batch">Baixar APKs automaticamente em lote</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Verifica cada aplicativo na fila para a versão mais recente suportada por suas modificações e a baixa com o primeiro assistente confiável quando estiver ausente ou desatualizada</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Baixar APKs não verificados automaticamente</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Também baixa APKs cuja assinatura o Morphe não consegue verificar, portanto, um arquivo modificado não seria detectado</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Nenhum arquivo aqui</string>
     <string name="file_picker_read_error">Não é possível ler este diretório</string>

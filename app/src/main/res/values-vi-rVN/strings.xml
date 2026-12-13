@@ -283,11 +283,11 @@
     <string name="home_apk_availability_have">Không, tôi có rồi</string>
     <string name="home_apk_helper_download">Dùng ứng dụng hỗ trợ</string>
     <string name="home_apk_helper_untrusted">Một ứng dụng trợ lý đã được cài đặt nhưng chưa được tin tưởng, vì vậy nó không được hiển thị ở đây</string>
-    <string name="home_apk_helper_untrusted_action">Xem lại các ứng dụng trợ lý</string>
+    <string name="home_apk_helper_untrusted_action">Xem lại các ứng dụng hỗ trợ</string>
     <string name="home_apk_helper_title">Tải bằng ứng dụng hỗ trợ</string>
     <string name="home_apk_helper_description">Morphe sẽ yêu cầu ứng dụng hỗ trợ bên dưới tải APK gốc rồi gửi lại tệp cho Morphe</string>
     <!-- Label of a footer button beside "Cancel". Keep it short, a longer one moves the buttons onto two rows -->
-    <string name="home_apk_helper_continue">Mở trợ giúp</string>
+    <string name="home_apk_helper_continue">Mở ứng dụng hỗ trợ</string>
     <string name="home_apk_helper_warning">Chỉ tiếp tục khi bạn tin tưởng ứng dụng hỗ trợ này. Trước khi vá, Morphe sẽ kiểm tra tên gói, phiên bản và chữ ký của mọi tệp nhận được</string>
     <string name="home_apk_helper_warning_unverified">Chỉ tiếp tục khi bạn tin tưởng ứng dụng hỗ trợ này. Vì Morphe không thể xác minh chữ ký của APK này, nên sẽ không thể phát hiện nếu tệp đã bị sửa đổi</string>
     <string name="home_apk_helper_no_result">Không nhận được APK từ ứng dụng hỗ trợ</string>
@@ -1382,6 +1382,8 @@ Chi tiết: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Bỏ qua hướng dẫn tải xuống và mở trình hỗ trợ đáng tin cậy</string>
     <string name="settings_system_apk_download_helper_auto_batch">Tự động tải xuống APK hàng loạt</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Kiểm tra mọi ứng dụng trong hàng đợi để tìm phiên bản mới nhất mà các bản vá hỗ trợ và tải xuống bằng trình hỗ trợ tin cậy đầu tiên khi phiên bản đó bị thiếu hoặc cũ hơn</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Tự động tải xuống các APK chưa được xác minh</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Đồng thời tải xuống các APK mà Morphe không thể kiểm tra chữ ký, vì vậy các tệp đã bị chỉnh sửa sẽ không được phát hiện</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Chẳng có gì ở đây cả</string>
     <string name="file_picker_read_error">Không thể đọc thư mục này</string>
